@@ -1,26 +1,24 @@
 # **TERMS OF REFERENCE**
 
-## **TECHNICAL PART**
+### **TECHNICAL PART**
 
-### Project Objective
+## Project Objective
 
-The objective of this project is to develop a Plat-form, where _Creators_ will register, publish, label and market their creations. _Visitors_ will be able to get a general picture on what the platform does. _Citizens_ (users who have signed up) will be able to read the summaries on the database, to read, comment and contribute to creation books, to order annexes and to comment the various creations. _Creators_ will be _Citizens_ who have [signed up](#sdfootnote1anc) as _Creators_, who have written a short biography and who have registered a first creation book on the database. _Adviser_s will be _Citizen_s who have signed up as _Adviser_s, who have prepared a showcase and who have been admitted advising _Creators_ for a period of 5 years. _Expert_s will be _Advisers_ who are accredited to label Creabooks. _Investor_s will be _Citizen_s who have signed up as _Investor_s, who have prepared a showcase and who have been admitted investing in creation for a period of 5 years.
+The objective of this project is to develop a Platform, where _Creators_ will register, publish, label and market their creations. _Visitors_ will be able to get a general picture on what the platform does. _Citizens_ (users who have signed up) will be able to read the summaries on the database, to read, comment and contribute to creation books, to order annexes and to comment the various creations. _Creators_ will be _Citizens_ who have signed up<sup>[1](#myfootnote1)</sup> as _Creators_, who have written a short biography and who have registered a first creation book on the database. _Advisers_ will be _Citizens_ who have signed up as _Advisers_, who have prepared a showcase and who have been admitted advising _Creators_ for a period of 5 years. _Experts_ will be _Advisers_ who are accredited to label **Creabooks**. _Investors_ will be _Citizens_ who have signed up as _Investors_, who have prepared a showcase and who have been admitted investing in creation for a period of 5 years.
 
-_Citizen_s will read the books for free and can comment and evaluate the published books (Creabooks). These comments will contribute to the labelling process. _Citizen_s will pay a tariff to download Creabooks or Annexes as provided by admin and the revenue on this will be shared with Authors. Authors may consult _Adviser_s for which they have to pay the consultant fee according to tariff or on a special agreement.
+_Citizens_ will read the books for free and can comment and evaluate the published books (**Creabooks**). These comments will contribute to the labelling process. _Citizens_ will pay a tariff to download **Creabooks **or Annexes as provided by admin and the revenue on this will be shared with Authors. Authors may consult _Advisers_ for which they have to pay the consultant fee according to tariff or on a special agreement.
 
 A market of creation, will allow _Creators_ to sell license or products derived from their creations. Various other transactions will be developed. Blockchain will be used for KYC, safe registration, timestamping, digital currency etc.…
 
 The system will be fully documented, safe, resilient, fast and ergonomic. The admin manual that will be supplied will include a Consistent Glossary of all tags, labels and commands used by the software.
 
-# Project Work Flow
-
+## Project Work Flow
 To be drawn by Developer with the list of work tasks as part of the first order.
 
-# What is to be delivered deliver
-
+## What is to be delivered?
 A platform connected to the existing showroom with all copyrights attached, themes and plugin software:
 
-## _Creator_ features
+### _Creator_ features
 
 _Creators_ will have below features:
 
@@ -40,11 +38,11 @@ PS: Plugins are wished for **contact form** , book editing, book commenting, ord
 
 Users of the website will have below features:
 
-- _ **Visitor** _ **user** : The _Visitor_ can enter website and can view all the home page and may access the _Visitor_&#39;s thumb nail (BLOGS, FAQ, FORUM).
-- _ **Citizen** _ **user** : _Visitor_ will register as _Citizen_s using sign-up routine. He is able to use the search engine and access or view all the publish books only after login. He has the right to comment and to contest the value of Creabooks.
-- **ID Code:** The various user&#39;s right will vary according **signup routine** (_Citizen_, _Creator_, _Adviser_ and _Investor)_. Their rights and ID will be determined by a permanent and unique ID Code. The ID Code will be a standard lifetime code.
+- **_Visitor_ user** : The _Visitor_ can enter website and can view all the home page and may access the _Visitor_&#39;s thumb nail (BLOGS, FAQ, FORUM).
+- **_Citizen_ user** : _Visitor_ will register as _Citizens_ using sign-up routine. He is able to use the search engine and access or view all the publish books only after login. He has the right to comment and to contest the value of Creabooks.
+- **ID Code:** The various user&#39;s right will vary according **signup routine** (_Citizens_, _Creator_, _Adviser_ and _Investor)_. Their rights and ID will be determined by a permanent and unique ID Code. The ID Code will be a standard lifetime code.
 - **Read Published books:** _Citizen_ can open, evaluate, read &amp; comment published books for free. They must pay for reading and commenting encrypted non-classified annexes or introduce a dispute.
-- **Payment:** For reading encrypted annexes or uploading Creabooks, _Citizen_s need to pay using PayPal payment gateway. The rights of _Creators, Advisers and Investors_ also support a (low) entrance fee. Other products may be sold on the creation market.
+- **Payment:** For reading encrypted annexes or uploading Creabooks, _Citizens_ need to pay using PayPal payment gateway. The rights of _Creators, Advisers and Investors_ also support a (low) entrance fee. Other products may be sold on the creation market.
 
 ## _Investor_ features
 
@@ -246,4 +244,4 @@ Date:
 
 The Developer
 
-[1](#sdfootnote1anc) Citizens&#39; sign up if a **signup routine** with KYC Facebook, LinkedIn, google of fiche to fill plus captcha, mail and passport confirmation.
+<a name="myfootnote1">1</a>: Citizens&#39; sign up if a **signup routine** with KYC Facebook, LinkedIn, google of fiche to fill plus captcha, mail and passport confirmation.
