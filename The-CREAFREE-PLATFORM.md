@@ -1,13 +1,10 @@
-## **TERMS OF REFERENCE**
+# **TERMS OF REFERENCE**
 
-1.
 ## **TECHNICAL PART**
 
-# Project Objective
+### Project Objective
 
-The objective of this project is to develop a Plat-form, where _Creators_ will register, publish, label and market their creations. _Visitor_s will be able to get a general picture on what the platform does. _Citizen_s (users who have signed up) will be able to read the summaries on the database, to read, comment and contribute to creation books, to order annexes and to comment the various creations. _Creators_ will be _Citizen_s who have signed up
-# 1
- as _Creators_, who have written a short biography and who have registered a first creation book on the database. _Adviser_s will be _Citizen_s who have signed up as _Adviser_s, who have prepared a showcase and who have been admitted advising _Creators_ for a period of 5 years. _Expert_s will be _Advisers_ who are accredited to label Creabooks. _Investor_s will be _Citizen_s who have signed up as _Investor_s, who have prepared a showcase and who have been admitted investing in creation for a period of 5 years.
+The objective of this project is to develop a Plat-form, where _Creators_ will register, publish, label and market their creations. _Visitors_ will be able to get a general picture on what the platform does. _Citizens_ (users who have signed up) will be able to read the summaries on the database, to read, comment and contribute to creation books, to order annexes and to comment the various creations. _Creators_ will be _Citizens_ who have signed up as _Creators_, who have written a short biography and who have registered a first creation book on the database. _Adviser_s will be _Citizen_s who have signed up as _Adviser_s, who have prepared a showcase and who have been admitted advising _Creators_ for a period of 5 years. _Expert_s will be _Advisers_ who are accredited to label Creabooks. _Investor_s will be _Citizen_s who have signed up as _Investor_s, who have prepared a showcase and who have been admitted investing in creation for a period of 5 years.
 
 _Citizen_s will read the books for free and can comment and evaluate the published books (Creabooks). These comments will contribute to the labelling process. _Citizen_s will pay a tariff to download Creabooks or Annexes as provided by admin and the revenue on this will be shared with Authors. Authors may consult _Adviser_s for which they have to pay the consultant fee according to tariff or on a special agreement.
 
