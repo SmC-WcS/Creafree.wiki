@@ -6,7 +6,7 @@
 
 The objective of this project is to develop a Platform, where _Creators_ will register, publish, label and market their creations. _Visitors_ will be able to get a general picture on what the platform does. _Citizens_ (users who have signed up) will be able to read the summaries on the database, to read, comment and contribute to creation books, to order annexes and to comment the various creations. _Creators_ will be _Citizens_ who have signed up<sup>[1](#myfootnote1)</sup> as _Creators_, who have written a short biography and who have registered a first creation book on the database. _Advisers_ will be _Citizens_ who have signed up as _Advisers_, who have prepared a showcase and who have been admitted advising _Creators_ for a period of 5 years. _Experts_ will be _Advisers_ who are accredited to label **Creabooks**. _Investors_ will be _Citizens_ who have signed up as _Investors_, who have prepared a showcase and who have been admitted investing in creation for a period of 5 years.
 
-_Citizens_ will read the books for free and can comment and evaluate the published books (**Creabooks**). These comments will contribute to the labelling process. _Citizens_ will pay a tariff to download **Creabooks **or Annexes as provided by admin and the revenue on this will be shared with Authors. Authors may consult _Advisers_ for which they have to pay the consultant fee according to tariff or on a special agreement.
+_Citizens_ will read the books for free and can comment and evaluate the published books (**Creabooks**). These comments will contribute to the labelling process. _Citizens_ will pay a tariff to download **Creabooks** or Annexes as provided by admin and the revenue on this will be shared with Authors. Authors may consult _Advisers_ for which they have to pay the consultant fee according to tariff or on a special agreement.
 
 A market of creation, will allow _Creators_ to sell license or products derived from their creations. Various other transactions will be developed. Blockchain will be used for KYC, safe registration, timestamping, digital currency etc.…
 
@@ -23,7 +23,7 @@ A platform connected to the existing showroom with all copyrights attached, them
 _Creators_ will have below features:
 
 - **Registered creation:** Creation will be registered by their name the creator(s) will then edit the Creabook. A special world Register creation Code is given.
-- **Publish books:** Platform will publish Creabooks according to the process and format designed by the Platform. A special publication number is given.A special world Publication creation Code
+- **Publish books:** Platform will publish Creabooks according to the process and format designed by the Platform. A special Publication creation Code is given.
 - **Encrypted annexes** : the Creabooks may include encrypted annexes that either will be free download, or classified and remain confidential, or may be downloaded by _Citizen_s against payment.
 
 There will be several types of databases (Single creations&#39; Register, Publication of creation, Encrypted annexes) all interlinked by the hexa world serial number with timestamp when the Creabook is published. These encrypted annexes will vary as per the subscription levels defined by admin.
