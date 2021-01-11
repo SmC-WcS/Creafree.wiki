@@ -24,13 +24,13 @@ _Creators_ will have below features:
 
 - **Registered creation:** Creation will be registered by their name the creator(s) will then edit the Creabook. A special world Register creation Code is given.
 - **Publish books:** Platform will publish Creabooks according to the process and format designed by the Platform. A special Publication creation Code is given.
-- **Encrypted annexes** : the Creabooks may include encrypted annexes that either will be free download, or classified and remain confidential, or may be downloaded by _Citizen_s against payment.
+- **Encrypted annexes** : the Creabooks may include encrypted annexes that either will be free download, or classified and remain confidential, or may be downloaded by _Citizens_ against payment.
 
-There will be several types of databases (Single creations&#39; Register, Publication of creation, Encrypted annexes) all interlinked by the hexa world serial number with timestamp when the Creabook is published. These encrypted annexes will vary as per the subscription levels defined by admin.
+There will be several types of databases (Single creations&#39; Register, Publication of creation, Encrypted annexes) all interlinked by the hexadecimal world serial number with timestamp when the **Creabook** is published. These encrypted annexes will vary as per the subscription levels defined by admin.
 
 - **Orders:** _Creators_ may order help and assistance to draft his Creabooks, label and administrate them. These orders will be registers on an Order Distribution Databank and will be dispatched according procedures decided by the administrator.
 - **Payment:** For publishing Creabooks, _Creator_ needs to pay online for a subscription as defined by admin. PayPal will be integrated as a payment gateway. The _Creator_ pays to confirm the permanent registration of his creation and a 5-year publication of his creation book, as per the selected subscription. He can always update his book and annexes by paying the applicable subscription.
-- **Creation Market:** He can create marketplace for _Investor_s, where _Investor_s can view conditions for loans, shares or licenses and can pay _Creator_ for corresponding products &amp; licenses on their shops.
+- **Creation Market:** He can create marketplace for _Investors_, where _Investors_ can view conditions for loans, shares or licenses and can pay _Creator_ for corresponding products &amp; licenses on their shops.
 
 PS: Plugins are wished for **contact form** , book editing, book commenting, order distribution, commerce marking.
 
@@ -44,26 +44,25 @@ Users of the website will have below features:
 - **Read Published books:** _Citizen_ can open, evaluate, read &amp; comment published books for free. They must pay for reading and commenting encrypted non-classified annexes or introduce a dispute.
 - **Payment:** For reading encrypted annexes or uploading Creabooks, _Citizens_ need to pay using PayPal payment gateway. The rights of _Creators, Advisers and Investors_ also support a (low) entrance fee. Other products may be sold on the creation market.
 
-## _Investor_ features
+## _Investors_ features
 
-_Investor_s are individuals who may be mandated to represent legal entities. They may sign various contracts and smart contracts for whole series of sharing the content of the creation with the _Creators_ or with qualified _Adviser_s having confidentiality agreement, resellers, loan agreement, investment agreement, license agreement etc. and can publish Investbook (Terms of reference for R&amp;D similar to creation books) in the creations&#39; market.
+_Investors_ are individuals who may be mandated to represent legal entities. They may sign various contracts and smart contracts for whole series of sharing the content of the creation with the _Creators_ or with qualified _Advisers_ having confidentiality agreement, resellers, loan agreement, investment agreement, license agreement etc. and can publish Investbook (Terms of reference for R&amp;D similar to creation books) in the creations&#39; market.
 
 ## _Adviser_ features
 
 The _Adviser_ is specialized in various types of advice:
 
-- Counsels _Adviser_s
-- _Expert_s for label
-- _Expert_ of legal acts
+- Counsels _Advisers_
+- _Experts_ for label
+- _Experts_ of legal acts
 
-_Adviser_s pay to have their application examined by Creafree and their showroom published (short and extended).
+_Advisers_ pay to have their application examined by Creafree and their showroom published (short and extended).
 
 As in all cases, special discount coupons may be used for all payments (Discount coupons may be offered for other operations to concerned users).
 
 **Contact forms** (including questionnaires) are designed by the administrator. The necessary empty templates are provided with the website to
 
-- Recruit Creation _Adviser_s, Label _Expert_s and Share _Expert_
-
+- Recruit Creation _Advisers_, Label _Experts_ and Share _Experts_
 - Collect and update data for showroom
 - Answer order or application form to or of the administrator
 
@@ -86,14 +85,14 @@ Admin panel is the panel where the front end of the website is managed.
 - **Book Management** : _Creators_ and other actors will be managed by admin
 - **Multilinguistic manager** – The website will be delivered working both in English and French language. Translation in French will be done according to the matrix proposed by the Developer to Client. Admin will be able to manage future language translations
 
-# Misc Comments
+## Misc Comments
 
-- The annexes are referenced by a number in the part of the Creabook which is called as the declaration. The annexes are separate encrypted files. Each file has a status indicating if it may be consulted by _Citizen_s and at which price.
+- The annexes are referenced by a number in the part of the **Creabook** which is called as the declaration. The annexes are separate encrypted files. Each file has a status indicating if it may be consulted by _Citizens_ and at which price.
 - Creabooks will be consulted in responsive pdf format, after paying user can be able to download it or non-classified encrypted annexes. The Creabook will be written off line and downloaded online or will be edited directly online.
-- The questionnaire forms for _Adviser_s will be manually shared by admin using appropriate plugins. An appropriate inbox, sent message and composing a message by each user will be proposed to each user. BCC admin for every email exchange from any users will be implemented.
+- The questionnaire forms for _Advisers_ will be manually shared by admin using appropriate plugins. An appropriate inbox, sent message and composing a message by each user will be proposed to each user. BCC admin for every email exchange from any users will be implemented.
 - Multi linguistic feature will be included as additional, where users can have their own market place to sell and buy under contracts the creations, read Creabooks and annexes in various languages using appropriate plugins.
-- **Market of Creation** will be included as additional feature where _Creators_, resellers and _Investor_s may sell and buy creation under various contracts. _Investor_ can send request to become seller on the marketplace using appropriate plugins.
-  - Admin approve/disprove _Investor_s profile.
+- **Market of Creation** will be included as additional feature where _Creators_, resellers and _Investors_ may sell and buy creation under various contracts. _Investors_ can send request to become seller on the marketplace using appropriate plugins.
+  - Admin approve/disprove _Investors_ profile.
   - Admin approve/disprove seller creation, he can sell only the creations from the _Creators_ of the website.
   - Admin will manage payment mode.
   - Admin can define commission on every selling publication or he can set global commission as required.
@@ -104,7 +103,7 @@ Admin panel is the panel where the front end of the website is managed.
   - Admin can view all the publications of each _Investor_ separately
   - Admin can view the list of _Investor_ orders.
   - Separate _Investor_ profile and his shop.
-  - Unique Shop name for every _Investor_. No two _Investor_s can have the same shop name.
+  - Unique Shop name for every _Investor_. No two _Investors_ can have the same shop name.
   - _Investor_ can activate/deactivate publication as required.
   - _Investor_ publications cannot be active, if _Investor_ status is inactive.
   - _Investor_ can view the total amount of the order on order detail page.
@@ -113,85 +112,60 @@ Admin panel is the panel where the front end of the website is managed.
   - _Investor_ can delete inactive images.
   - Articles, YouTube, FAQ, Blog, Wiki and Forum will be provided to the administrator as specified in the terms of reference of the client (some such as blogs and webinars may be ordered and sold on decision of the administrator).
 
-# Estimate based on Deliverables
+## Estimate based on Deliverables
 
 ## Phase 1:
 
-| **SPRINT**
- | **Task Information** | **Time Estimation**** (In Hours)** |
+| **SPRINT** | **Task Information** | **Time Estimation**** (In Hours)** |
 | --- | --- | --- |
 | 01 | Designing Whole project layout and list of plugins |
- |
-|
- |
 | 02 | Signup/Login/Registration and ID of all users |
- |
 | 03 | Register, load, edit and publish books by _Creator_ |
- |
 | 04 | Payment gateway – PayPal |
- |
 | 05 | Search, read and comment published book by _Citizens_ |
- |
 | 06 | _Creators_ users their profiles and features (dashboard, orders and help) |
- |
 | 07 | _Citizens_ users their profiles and features (dashboard, orders and help) |
- |
 | 08 | _Adviser_s users their profiles and features (dashboard, orders and help) |
- |
 | 09 | _Investor_s users their profiles and features (dashboard, orders and help) |
- |
 | 10 | Forms / questionnaire (include Back-End) |
- |
-| **Admin Panel** |
+| **Admin Panel** 
 | 11 | User Management |
- |
 | 12 | Payment management |
 | 13 | CMS Management |
 | 14 | Books Management |
 | 15 | Beta testing and making website live on server |
- |
-|
- | Total approximate efforts in days |
- |
-|
- | Total approximate efforts in weeks |
- |
+| | **Total approximate efforts in days** |
+| | **Total approximate efforts in weeks** |
 
 ## Phase 2 Deliverables:
 
-| # | Task Information | Time Estimation(In Hours) |
+|**#**| Task Information | Time Estimation(In Hours) |
 | --- | --- | --- |
 | 1 | Multi language feature |
- |
 | 2 | Advanced Market place for users |
- |
-|
- | Total approximate efforts in days |
- |
-|
- | Total approximate efforts in weeks |
- |
+|| **Total approximate efforts in days** |
+|| **Total approximate efforts in weeks** |
 
 \*Sprint will start by a defined project and end by an approved report and documented test.
 
-# User Access Management
+## User Access Management
 
 | **Item** | **Platform/OS** | **Device** |
 | --- | --- | --- |
-| **Author/ _Creator_** | Web Panel | PC/Laptop/mobiles |
-| **User / _Visitor_** | Web Panel | PC/Laptop/mobiles |
-| **Specialist / _Adviser_s** | Web Panel | PC/Laptop/mobiles |
-| **_Investor_s** | Web Panel | PC/Laptop/mobiles |
+| Author/ _Creator_ | Web Panel | PC/Laptop/mobiles |
+| User / _Visitor_ | Web Panel | PC/Laptop/mobiles |
+| Specialist / _Advisers_ | Web Panel | PC/Laptop/mobiles |
+| _Investors_ | Web Panel | PC/Laptop/mobiles |
 | Admin Panel | Web Panel | PC/Laptop/mobiles |
 
-# Proposed Technologies
+## Proposed Technologies
 
 | **Components** | **Services** |
 | --- | --- |
 | Database | My SQL |
 | Programming Language | To be defined cost/safety/ergonomic/resilience |
 
-Final workflow and Deliverables
+## Final workflow and Deliverables
 
 The designs provided will be with the scientific, sober and professional look. Once the project is initiated, the design mockups will be provided. They will provide a clear view on the architecture, design, layout and ergonomic of the website (sprint 1).
 
@@ -203,7 +177,7 @@ After successful deployment and all necessary tests, the zip file of the source 
 
 The Developer will save his work each day and will keep an update copy on his local server. This copy will be kept during 4 years after the work completion and may be asked by the customer at any time.
 
-# Our Application Development Process
+## Our Application Development Process
 
 **Design:**
  The first step of the process will be to design and creating PSD&#39;s mockup and which will be shared with the Client. Once verified the slicing will be done i.e. XHTML. At the end of the designing phase all designs will be put onto our development server so that all details can be centralized between the team (Designer, developer, tester, PM).
@@ -236,7 +210,7 @@ In parallel with the technical service provided the Company of the Developer may
 - PCI Compliance, Payment Card Industry security certificate **:** The industry required security certificate, this checks the website, database and server are all secure and free from vulnerabilities and is independently verified by a third party.
 - W3C Compliance, the HMTL standard authority **:** W3C compliance will assure compatibility with all of the main browsers.
 
-- Testing:Developer testing is included in the above estimate.
+- Testing: Developer testing is included in the above estimate.
 
 - AAA Compliance: Another W3C service, help users with visual disabilities to navigate and read your site.
 
